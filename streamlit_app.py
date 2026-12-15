@@ -112,18 +112,14 @@ st.markdown("""
 </style>
 <div class="brand-box">
   <svg width="240" height="175" viewBox="0 0 300 220">
-    <!-- Círculo aberto superior e inferior no tom vinho #853433 -->
     <path d="M 52 96 A 98 98 0 0 1 248 96" fill="none" stroke="#853433" stroke-width="2.2" stroke-linecap="round"/>
     <path d="M 56 134 A 98 98 0 0 0 244 134" fill="none" stroke="#853433" stroke-width="2.2" stroke-linecap="round"/>
-    <!-- Texto superior ESPAÇO -->
     <text x="150" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4" fill="#853433">ESPAÇO</text>
-    <!-- Monograma FV estilizado com arabesco -->
     <text x="150" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="76" fill="#853433">Fv</text>
     <path d="M 18 118 C 36 135, 75 112, 114 114" fill="none" stroke="#853433" stroke-width="2.6" stroke-linecap="round"/>
     <path d="M 18 118 C 12 110, 22 102, 28 108" fill="none" stroke="#853433" stroke-width="2.2" stroke-linecap="round"/>
     <path d="M 182 114 C 222 104, 260 112, 282 94" fill="none" stroke="#853433" stroke-width="2.6" stroke-linecap="round"/>
     <path d="M 282 94 C 288 86, 276 80, 271 87" fill="none" stroke="#853433" stroke-width="2.2" stroke-linecap="round"/>
-    <!-- Texto inferior ESPAÇO DE BELEZA -->
     <text x="150" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3.5" fill="#853433">ESPAÇO DE BELEZA</text>
   </svg>
 </div>
@@ -332,7 +328,7 @@ else:
 
     num_dona = "55" + "84" + "988800641"
     url_zap_topo = montar_link_zap(num_dona)
-    url_insta_topo = "https:" + chr(47) + chr(47) + "https://instagram.com" + chr(47) + "_espacofv" + chr(47)
+    url_insta_topo = "https:" + chr(47) + chr(47) + "instagram.com" + chr(47) + "_espacofv" + chr(47)
     st.markdown(f'<div class="social-links"><a class="social-btn insta-btn" href="{url_insta_topo}" target="_blank">@_espacofv</a><a class="social-btn zap-btn" href="{url_zap_topo}" target="_blank">WhatsApp (84) 98880-0641</a></div>', unsafe_allow_html=True)
 
     with st.expander("Ver Dias e Horários de Atendimento da Semana"):
